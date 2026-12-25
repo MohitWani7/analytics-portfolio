@@ -2,7 +2,7 @@
 
 Mohit Wani · University of Illinois Urbana Champaign · Global Career Accelerator
 
-Eight SQL case studies and one Python notebook explore questions about customer behavior, sustainability and operations.
+Eight SQL case studies and two Python notebooks explore questions about customer behavior, sustainability and operations.
 
 ## Featured work
 
@@ -11,6 +11,9 @@ How does the environmental impact of repurposing devices vary by region, device 
 
 **[Grammys website analytics](python/grammys.ipynb)**  
 How did engagement change after the Recording Academy split its website? The analysis compares daily traffic, pages per session, bounce rates and audience segments. The original notebook reported a 41.58% bounce rate for the combined site, compared with 40.16% for Grammy.com and 33.67% for the Recording Academy in the periods studied. Differences in audience and timing limit causal conclusions.
+
+**[Planetary weather](python/planet_weather.ipynb)**  
+Which planet produced this rover data? The notebook cleans 1,894 days of weather readings, then compares temperature and pressure cycles. A year of about 687 Earth days points to Mars. Completed with AI assistance (Claude).
 
 ## More SQL projects
 
@@ -36,5 +39,6 @@ For Python, install the Python and Jupyter extensions, select a Python 3 kernel 
 * tra_age_demographics.csv
 * desktop_users.csv
 * mobile_users.csv
+* planet_weather.csv
 
-The notebook preserves the original code cells, including course starter code, with shorter section headings. Saved outputs and assignment instructions are omitted. The code has not been rerun against the course data.
+The Grammys notebook preserves the original code cells, including course starter code, with shorter section headings. Saved outputs and assignment instructions are omitted. That code has not been rerun against the course data. The planetary weather notebook was run on the course data when it was completed, and was lightly condensed for this repository.
