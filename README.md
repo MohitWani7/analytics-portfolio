@@ -13,7 +13,7 @@ How does the environmental impact of repurposing devices vary by region, device 
 How did engagement change after the Recording Academy split its website? The analysis compares daily traffic, pages per session, bounce rates and audience segments. The original notebook reported a 41.58% bounce rate for the combined site, compared with 40.16% for Grammy.com and 33.67% for the Recording Academy in the periods studied. Differences in audience and timing limit causal conclusions.
 
 **[Planetary weather](python/planet_weather.ipynb)**  
-Which planet produced this rover data? The notebook cleans 1,894 days of weather readings, then compares temperature and pressure cycles. A year of about 687 Earth days points to Mars. Completed with AI assistance (Claude).
+Which planet produced this rover data? The notebook cleans 1,894 days of weather readings, then compares temperature and pressure cycles. A year of about 687 Earth days points to Mars.
 
 ## More SQL projects
 
